@@ -1106,7 +1106,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_JST:JST_PH_B6B-PH-K_1x06_P2.00mm_Vertical"
+		(property "Footprint" "Footprints:JST_B6B-PH-K-S_LF__SN_"
 			(at 102.87 86.36 0)
 			(hide yes)
 			(show_name no)
