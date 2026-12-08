@@ -793,10 +793,22 @@
 		)
 	)
 	(junction
+		(at 69.85 41.91)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4700db90-e41c-4d76-8448-cd9c718a3b8a")
+	)
+	(junction
 		(at 83.82 41.91)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "6426d81c-ee70-4a62-a630-7fdcdc965dbd")
+	)
+	(junction
+		(at 83.82 59.69)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b6292d37-ff61-4305-945d-7f5757a949af")
 	)
 	(junction
 		(at 83.82 57.15)
@@ -926,13 +938,33 @@
 	)
 	(wire
 		(pts
-			(xy 97.79 77.47) (xy 78.74 77.47)
+			(xy 83.82 59.69) (xy 83.82 57.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "41133b31-c055-42d6-ac61-916fd471e6fd")
+	)
+	(wire
+		(pts
+			(xy 97.79 77.47) (xy 64.77 77.47)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "4d81994d-5808-40ba-9f45-ed5ba5036d8e")
+	)
+	(wire
+		(pts
+			(xy 69.85 41.91) (xy 83.82 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5cc130b1-994f-492f-a056-8d8908a645f5")
 	)
 	(wire
 		(pts
@@ -956,7 +988,7 @@
 	)
 	(wire
 		(pts
-			(xy 78.74 77.47) (xy 78.74 41.91)
+			(xy 64.77 77.47) (xy 64.77 41.91)
 		)
 		(stroke
 			(width 0)
@@ -976,6 +1008,16 @@
 	)
 	(wire
 		(pts
+			(xy 69.85 59.69) (xy 83.82 59.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "99698e0e-a805-4b2f-abf2-a96127ad3b6e")
+	)
+	(wire
+		(pts
 			(xy 83.82 53.34) (xy 83.82 57.15)
 		)
 		(stroke
@@ -986,7 +1028,17 @@
 	)
 	(wire
 		(pts
-			(xy 78.74 41.91) (xy 83.82 41.91)
+			(xy 69.85 41.91) (xy 69.85 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ab1068bf-1602-4614-b1b8-ec6a5ce0cdf4")
+	)
+	(wire
+		(pts
+			(xy 64.77 41.91) (xy 69.85 41.91)
 		)
 		(stroke
 			(width 0)
@@ -1003,6 +1055,16 @@
 			(type default)
 		)
 		(uuid "ad780f63-9206-403a-aec8-b604d479aef2")
+	)
+	(wire
+		(pts
+			(xy 69.85 53.34) (xy 69.85 59.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b3c5d575-634a-41aa-9c37-5650f993e604")
 	)
 	(wire
 		(pts
@@ -1056,7 +1118,7 @@
 	)
 	(wire
 		(pts
-			(xy 83.82 74.93) (xy 83.82 57.15)
+			(xy 83.82 74.93) (xy 83.82 59.69)
 		)
 		(stroke
 			(width 0)
@@ -1073,6 +1135,88 @@
 			(type default)
 		)
 		(uuid "fc52fee3-ba9d-41a2-a01d-628a88e97b98")
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 69.85 49.53 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "092b4478-2409-4276-b57f-7731efb479cf")
+		(property "Reference" "C2"
+			(at 73.66 48.2599 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1 uF"
+			(at 73.66 50.7999 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
+			(at 70.8152 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 69.85 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 69.85 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "71117698-6029-4293-9eb8-ebce6d5e1968")
+		)
+		(pin "2"
+			(uuid "7287f88c-09c9-457b-9185-8d8cdd5f7981")
+		)
+		(instances
+			(project "Small Pressure Sensor PCB"
+				(path "/8329e009-3df5-4aea-b5e2-db609cf52845"
+					(reference "C2")
+					(unit 1)
+				)
+			)
+		)
 	)
 	(symbol
 		(lib_id "Connector:Conn_01x06_Pin")

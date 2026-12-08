@@ -284,6 +284,164 @@
 			)
 		)
 	)
+	(footprint "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
+		(layer "F.Cu")
+		(uuid "9ca3c44e-806e-44a9-9233-4b04502f95df")
+		(at 25 36.5 -90)
+		(descr "Capacitor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
+		(tags "capacitor handsolder")
+		(property "Reference" "C2"
+			(at 0 -1.85 90)
+			(layer "F.SilkS")
+			(uuid "3ccc153d-4028-4557-b9e4-1fff39045334")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "1 uF"
+			(at 0 1.85 90)
+			(layer "F.Fab")
+			(uuid "29f12a12-516a-4801-b2ec-c4c8f16530fa")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "94ce5d31-9f78-414d-a64a-95d3c8aaac33")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c1aa61f7-8ae8-4b48-8dfe-05fff128f189")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+			(at 0 0 90)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "44b2bafe-5fa2-435d-a1e3-c0631307d927")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "C_*")
+		(path "/092b4478-2409-4276-b57f-7731efb479cf")
+		(sheetname "/")
+		(sheetfile "Small Pressure Sensor PCB.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
+		(attr smd)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start -0.711252 0.91)
+			(end 0.711252 0.91)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "7525b5d9-08d5-4d51-bc75-ed568ae90506")
+		)
+		(fp_line
+			(start -0.711252 -0.91)
+			(end 0.711252 -0.91)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "6d3b2bf2-d3fc-488d-b738-69a8c83d0a4e")
+		)
+		(fp_rect
+			(start -2.48 -1.15)
+			(end 2.48 1.15)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "57de1f17-9ae9-4450-a425-34f2e5830cbf")
+		)
+		(fp_rect
+			(start -1.6 -0.8)
+			(end 1.6 0.8)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "259c98c6-7193-4cc8-95d5-cf3ac2e91d81")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(uuid "430e6003-e18b-4721-9162-78190e2a8ede")
+			(effects
+				(font
+					(size 0.8 0.8)
+					(thickness 0.12)
+				)
+			)
+		)
+		(pad "1" smd roundrect
+			(at -1.5625 0 270)
+			(size 1.325 1.8)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.188679)
+			(net "Net-(J1-Pin_1)")
+			(pintype "passive")
+			(uuid "35ae395b-661e-4b24-83a9-257269493b0a")
+		)
+		(pad "2" smd roundrect
+			(at 1.5625 0 270)
+			(size 1.325 1.8)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.188679)
+			(net "Net-(J1-Pin_2)")
+			(pintype "passive")
+			(uuid "3eb4ebd9-a9f5-43ae-91c3-9ccf0043ffd7")
+		)
+		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_1206_3216Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
 	(footprint "Footprints:XDCR_ABP2DANT150PGSA3XX"
 		(layer "F.Cu")
 		(uuid "c9c71075-7734-4dc0-bf54-e21932ba96ed")
@@ -697,7 +855,7 @@
 	(footprint "Connector_JST:JST_PH_B6B-PH-K_1x06_P2.00mm_Vertical"
 		(layer "B.Cu")
 		(uuid "34f2fe39-68e6-4c18-b288-5a53cda63092")
-		(at 28.75 29)
+		(at 28.75 28.75)
 		(descr "JST PH series connector, B6B-PH-K (http://www.jst-mfg.com/product/pdf/eng/ePH.pdf)")
 		(tags "connector JST PH vertical")
 		(property "Reference" "J1"
@@ -1289,16 +1447,48 @@
 		)
 	)
 	(gr_rect
-		(start 26.25 25.5)
-		(end 41.25 40)
+		(start 23.75 25.5)
+		(end 41.5 40)
 		(stroke
 			(width 0.05)
-			(type default)
+			(type solid)
 		)
 		(fill no)
 		(locked yes)
 		(layer "Edge.Cuts")
 		(uuid "317f0c96-add3-4256-8011-ce39d8c3501f")
+	)
+	(segment
+		(start 25 34.9375)
+		(end 25.5625 34.9375)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "Net-(J1-Pin_1)")
+		(uuid "02d47f11-fb8c-43bb-a32b-012f17c25901")
+	)
+	(segment
+		(start 26 34.5)
+		(end 27.75 34.5)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "Net-(J1-Pin_1)")
+		(uuid "18dbc0ac-c276-460c-bae6-f95c9921fd83")
+	)
+	(segment
+		(start 25.5625 34.9375)
+		(end 26 34.5)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "Net-(J1-Pin_1)")
+		(uuid "33bf4866-75f3-4e39-891a-08c5e21a675d")
+	)
+	(segment
+		(start 28.875 35.5)
+		(end 27.8125 34.4375)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "Net-(J1-Pin_1)")
+		(uuid "3b715b3c-6fd1-407d-936e-a8ab0401ed11")
 	)
 	(segment
 		(start 28.875 35.5)
@@ -1315,6 +1505,14 @@
 		(layer "F.Cu")
 		(net "Net-(J1-Pin_1)")
 		(uuid "4b781f2e-6a85-493f-bc93-dd0c80a32771")
+	)
+	(segment
+		(start 27.75 34.5)
+		(end 27.8125 34.4375)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "Net-(J1-Pin_1)")
+		(uuid "5186ec48-9431-4e0e-8fc4-1ccb7c467d3a")
 	)
 	(segment
 		(start 27.25 33.875)
@@ -1341,7 +1539,7 @@
 		(uuid "aa4740a4-0421-4745-be4e-c905b58ecfe5")
 	)
 	(segment
-		(start 28.875 35.5)
+		(start 27.8125 34.4375)
 		(end 27.25 33.875)
 		(width 0.2)
 		(layer "F.Cu")
@@ -1357,12 +1555,36 @@
 		(uuid "099c248c-96bb-4713-88ca-6bddadc35928")
 	)
 	(segment
+		(start 25.4375 38.5)
+		(end 28.415 38.5)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "Net-(J1-Pin_2)")
+		(uuid "233038b9-28ba-42a4-824d-badbe70cd14c")
+	)
+	(segment
 		(start 27.6775 38.04)
 		(end 27 37.3625)
 		(width 0.2)
 		(layer "F.Cu")
 		(net "Net-(J1-Pin_2)")
 		(uuid "a0d01f73-2f64-44a9-a93b-e7678867b670")
+	)
+	(segment
+		(start 28.415 38.5)
+		(end 28.875 38.04)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "Net-(J1-Pin_2)")
+		(uuid "d9b26597-e117-4bd5-bf01-ba10b1381c13")
+	)
+	(segment
+		(start 25 38.0625)
+		(end 25.4375 38.5)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "Net-(J1-Pin_2)")
+		(uuid "f7e6f8c0-2f4e-44f9-b892-b7a86a56cea7")
 	)
 	(segment
 		(start 30.75 29)
