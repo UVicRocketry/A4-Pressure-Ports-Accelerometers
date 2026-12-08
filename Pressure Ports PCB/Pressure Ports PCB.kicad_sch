@@ -449,6 +449,310 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Connector:Conn_01x05_Pin"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at 0 7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Conn_01x05_Pin"
+				(at 0 -7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Generic connector, single row, 01x05, script generated"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_locked" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "connector"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Connector*:*_1x??_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Conn_01x05_Pin_1_1"
+				(rectangle
+					(start 0.8636 5.207)
+					(end 0 4.953)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(rectangle
+					(start 0.8636 2.667)
+					(end 0 2.413)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(rectangle
+					(start 0.8636 0.127)
+					(end 0 -0.127)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(rectangle
+					(start 0.8636 -2.413)
+					(end 0 -2.667)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(rectangle
+					(start 0.8636 -4.953)
+					(end 0 -5.207)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 5.08) (xy 0.8636 5.08)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 2.54) (xy 0.8636 2.54)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 0) (xy 0.8636 0)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 -2.54) (xy 0.8636 -2.54)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 -5.08) (xy 0.8636 -5.08)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at 5.08 5.08 180)
+					(length 3.81)
+					(name "Pin_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 2.54 180)
+					(length 3.81)
+					(name "Pin_2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 3.81)
+					(name "Pin_3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 -2.54 180)
+					(length 3.81)
+					(name "Pin_4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 -5.08 180)
+					(length 3.81)
+					(name "Pin_5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Connector:Conn_01x06_Pin"
 			(pin_names
 				(offset 1.016)
@@ -6245,16 +6549,6 @@
 	)
 	(wire
 		(pts
-			(xy 278.13 259.08) (xy 287.02 259.08)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "117287de-302f-4ec8-8450-2be5d311f09f")
-	)
-	(wire
-		(pts
 			(xy 299.72 101.6) (xy 299.72 104.14)
 		)
 		(stroke
@@ -6535,16 +6829,6 @@
 	)
 	(wire
 		(pts
-			(xy 278.13 261.62) (xy 287.02 261.62)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2108e4f5-3415-43ec-ad75-dafd70d62a41")
-	)
-	(wire
-		(pts
 			(xy 87.63 196.85) (xy 87.63 199.39)
 		)
 		(stroke
@@ -6665,6 +6949,16 @@
 	)
 	(wire
 		(pts
+			(xy 285.75 259.08) (xy 287.02 259.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "295a220c-2bd4-414e-89c5-4d7d731c5d5a")
+	)
+	(wire
+		(pts
 			(xy 278.13 198.12) (xy 167.64 198.12)
 		)
 		(stroke
@@ -6765,6 +7059,16 @@
 	)
 	(wire
 		(pts
+			(xy 279.4 264.16) (xy 279.4 261.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "318f8556-6063-4cc7-ac1e-7b3ef7503bbe")
+	)
+	(wire
+		(pts
 			(xy 226.06 133.35) (xy 226.06 137.16)
 		)
 		(stroke
@@ -6862,16 +7166,6 @@
 			(type default)
 		)
 		(uuid "3b3f7071-4d47-4a28-a2f1-6170cd99153a")
-	)
-	(wire
-		(pts
-			(xy 240.03 264.16) (xy 287.02 264.16)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3d572b56-a85b-41e2-af3f-c141ec44ccfb")
 	)
 	(wire
 		(pts
@@ -7012,6 +7306,16 @@
 			(type default)
 		)
 		(uuid "46a4cea8-68eb-4efa-ac3c-23e280bc7500")
+	)
+	(wire
+		(pts
+			(xy 279.4 261.62) (xy 287.02 261.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "47ab903d-a6e8-481d-af4c-4e185439df88")
 	)
 	(wire
 		(pts
@@ -8355,16 +8659,6 @@
 	)
 	(wire
 		(pts
-			(xy 278.13 256.54) (xy 287.02 256.54)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b00cf054-64d2-43e1-8a32-83bbe3a6690b")
-	)
-	(wire
-		(pts
 			(xy 313.69 185.42) (xy 290.83 185.42)
 		)
 		(stroke
@@ -8765,6 +9059,16 @@
 	)
 	(wire
 		(pts
+			(xy 285.75 256.54) (xy 287.02 256.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d45faa8b-0834-4bc9-a566-0c786b879eb3")
+	)
+	(wire
+		(pts
 			(xy 200.66 133.35) (xy 200.66 135.89)
 		)
 		(stroke
@@ -8962,6 +9266,16 @@
 			(type default)
 		)
 		(uuid "e082444a-b49b-4ed4-a14d-bbf4520195c5")
+	)
+	(wire
+		(pts
+			(xy 240.03 264.16) (xy 279.4 264.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e0c74895-3064-4410-9af3-12196962c6f1")
 	)
 	(wire
 		(pts
@@ -9434,16 +9748,6 @@
 		(uuid "1cf7b02d-5444-458b-8f18-20e753709b68")
 	)
 	(label "SPI_MOSI"
-		(at 278.13 261.62 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "1dcffe55-8276-4847-b5b7-6f6f5ba2deac")
-	)
-	(label "SPI_MOSI"
 		(at 165.1 262.89 0)
 		(effects
 			(font
@@ -9522,6 +9826,16 @@
 			(justify left bottom)
 		)
 		(uuid "4735cfb4-080f-42b1-b166-b0d2bd6d2bc8")
+	)
+	(label "SPI_MISO"
+		(at 285.75 256.54 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "47da0e75-2ada-4f7e-972e-457d6c3fda54")
 	)
 	(label "SPI_MOSI"
 		(at 304.8 109.22 0)
@@ -9633,16 +9947,6 @@
 		)
 		(uuid "7b8ca3fb-c9f6-46d4-87cf-ee1ced26e130")
 	)
-	(label "SPI_MISO"
-		(at 278.13 259.08 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "7ca47cdc-f4d5-4206-b605-48c80877060a")
-	)
 	(label "SPI_MOSI"
 		(at 303.53 158.75 0)
 		(effects
@@ -9753,16 +10057,6 @@
 		)
 		(uuid "9ea99fec-7c18-4c74-9a5d-d9ed78e776e4")
 	)
-	(label "SPI_SCK"
-		(at 278.13 256.54 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "b6ec39db-0746-471e-91cb-ecf878fe7c3a")
-	)
 	(label "SPI_MOSI"
 		(at 303.53 133.35 0)
 		(effects
@@ -9822,6 +10116,16 @@
 			(justify left bottom)
 		)
 		(uuid "e1394271-3e24-4880-9341-a6e3ea0fc69a")
+	)
+	(label "SPI_SCK"
+		(at 285.75 259.08 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "e263635a-493b-43b1-9ae4-36b589b87675")
 	)
 	(label "SPI_MOSI"
 		(at 219.71 171.45 0)
@@ -9885,7 +10189,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Footprints:JST_B6B-PH-K-S_LF__SN_"
+		(property "Footprint" "Connector_JST:JST_PH_B6B-PH-K_1x06_P2.00mm_Vertical"
 			(at 318.77 226.06 0)
 			(hide yes)
 			(show_name no)
@@ -10416,98 +10720,6 @@
 			(project "Pressure Ports PCB"
 				(path "/b2fb6c0d-0843-46bb-b259-12f92aa1adbf"
 					(reference "#PWR046")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:Conn_01x06_Pin")
-		(at 292.1 256.54 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "21bcbbb8-52c9-43e9-b673-afb7eb603721")
-		(property "Reference" "J13"
-			(at 291.465 246.38 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "Pitot Tube Sensor"
-			(at 291.465 248.92 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Footprints:JST_B6B-PH-K-S_LF__SN_"
-			(at 292.1 256.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 292.1 256.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Generic connector, single row, 01x06, script generated"
-			(at 292.1 256.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "516000e5-3dbd-4b46-9727-1a2e10a8aed8")
-		)
-		(pin "6"
-			(uuid "710574a9-1830-48c7-9989-81ca134728bf")
-		)
-		(pin "5"
-			(uuid "b86e3f3a-51f6-4828-a04d-6bf6c7a12e8b")
-		)
-		(pin "3"
-			(uuid "36f1d8dd-84e7-4c0a-a8d1-12eaad1cadef")
-		)
-		(pin "4"
-			(uuid "304fd981-f646-477a-9545-09b6d2e399e1")
-		)
-		(pin "1"
-			(uuid "5b5e2d2c-eddd-4277-a7dc-2323c8db071b")
-		)
-		(instances
-			(project "Pressure Ports PCB"
-				(path "/b2fb6c0d-0843-46bb-b259-12f92aa1adbf"
-					(reference "J13")
 					(unit 1)
 				)
 			)
@@ -11569,7 +11781,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Footprints:JST_B6B-PH-K-S_LF__SN_"
+		(property "Footprint" "Connector_JST:JST_PH_B6B-PH-K_1x06_P2.00mm_Vertical"
 			(at 318.77 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -15334,7 +15546,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Footprints:JST_B6B-PH-K-S_LF__SN_"
+		(property "Footprint" "Connector_JST:JST_PH_B6B-PH-K_1x06_P2.00mm_Vertical"
 			(at 317.5 153.67 0)
 			(hide yes)
 			(show_name no)
@@ -15993,7 +16205,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Footprints:JST_B6B-PH-K-S_LF__SN_"
+		(property "Footprint" "Connector_JST:JST_PH_B6B-PH-K_1x06_P2.00mm_Vertical"
 			(at 318.77 201.93 0)
 			(hide yes)
 			(show_name no)
@@ -16719,7 +16931,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Footprints:JST_B6B-PH-K-S_LF__SN_"
+		(property "Footprint" "Connector_JST:JST_PH_B6B-PH-K_1x06_P2.00mm_Vertical"
 			(at 318.77 55.88 0)
 			(hide yes)
 			(show_name no)
@@ -16971,7 +17183,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Footprints:JST_B6B-PH-K-S_LF__SN_"
+		(property "Footprint" "Connector_JST:JST_PH_B6B-PH-K_1x06_P2.00mm_Vertical"
 			(at 317.5 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -17064,7 +17276,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Footprints:JST_B6B-PH-K-S_LF__SN_"
+		(property "Footprint" "Connector_JST:JST_PH_B6B-PH-K_1x06_P2.00mm_Vertical"
 			(at 318.77 177.8 0)
 			(hide yes)
 			(show_name no)
@@ -18041,6 +18253,95 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector:Conn_01x05_Pin")
+		(at 292.1 256.54 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f0df0c07-c285-4531-850d-e81017963aae")
+		(property "Reference" "J13"
+			(at 291.465 246.38 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_01x05_Pin"
+			(at 291.465 248.92 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_JST:JST_PH_B5B-PH-K_1x05_P2.00mm_Vertical"
+			(at 292.1 256.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 292.1 256.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x05, script generated"
+			(at 292.1 256.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "4"
+			(uuid "216a5113-f879-45e2-9dd0-5b87cb13e0f9")
+		)
+		(pin "2"
+			(uuid "b9187b6a-d293-44c2-a1c0-ef712b10652f")
+		)
+		(pin "1"
+			(uuid "ee4582c6-2346-4dab-b416-5a9377538214")
+		)
+		(pin "3"
+			(uuid "200cf07b-6b40-4c01-ab8e-c9ab7a7f110b")
+		)
+		(pin "5"
+			(uuid "ec89b608-bcfc-4e81-81e5-24bcac1581d7")
+		)
+		(instances
+			(project "Pressure Ports PCB"
+				(path "/b2fb6c0d-0843-46bb-b259-12f92aa1adbf"
+					(reference "J13")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 66.04 91.44 0)
 		(unit 1)
@@ -18151,7 +18452,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Footprints:JST_B6B-PH-K-S_LF__SN_"
+		(property "Footprint" "Connector_JST:JST_PH_B6B-PH-K_1x06_P2.00mm_Vertical"
 			(at 318.77 104.14 0)
 			(hide yes)
 			(show_name no)
